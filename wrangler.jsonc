@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "smart-online-shop-orders-worker",
+  "main": "src/index.js",
+  "compatibility_date": "2026-01-01",
+  "vars": {
+    "ORDER_STORAGE_MODE": "telegram_only",
+    "ALLOWED_ORIGINS": "*",
+    "VALIDATE_BD_PHONE": "true"
+  }
+  // Add TELEGRAM_BOT_TOKEN & TELEGRAM_CHAT_ID in Cloudflare Dashboard -> Settings -> Variables and Secrets
+}
